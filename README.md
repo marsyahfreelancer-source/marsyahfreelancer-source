@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077b6,100:00b4d8&height=200&section=header&text=Marsyah Adelia Putri &fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077b6,100:00b4d8&height=200&section=header&text=Marsyah+Adelia+Putri&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
 <div align="center">
 
@@ -9,7 +9,7 @@
 </div>
 
 ## 🫧 About Me
-Hi, I'm Marsyah 👋 I'm a freelance web and mobile developer based in Indonesia.
+Hi, I'm Marsyah Adelia Putri 👋 I'm a newbie.
 
 - 🎨 I design interfaces in Figma, then bring them to life with code
 - 📱 I build mobile apps with Flutter
