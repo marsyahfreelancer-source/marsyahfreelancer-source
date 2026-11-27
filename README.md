@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Web+Developer;Flutter+%26+Laravel;Figma;Virtualbox;Canva;Selamat+datang+%F0%9F%8C%8A" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Web+Developer;Flutter+%26+Laravel;Figma;Virtualbox;Canva;Selamat+datang" alt="Typing" />
 
-[![Portfolio](https://img.shields.io/badge/Lihat_Portofolio-0077b6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://LINK-PORTOFOLIO-KAMU)
+[![Portfolio]](https://LINK-PORTOFOLIO-KAMU)
 
 </div>
 
